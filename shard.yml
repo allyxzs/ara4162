@@ -1,0 +1,10 @@
+name: ara4162
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Positive Training Caregiver — Daily-care assistant for positive training with a checklist, notes and warning signs (ARA 4162, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4162:
+    main: src/main.cr
